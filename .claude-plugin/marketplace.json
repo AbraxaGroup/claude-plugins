@@ -1,0 +1,25 @@
+{
+  "name": "abraxa",
+  "owner": {
+    "name": "Abraxa Group"
+  },
+  "metadata": {
+    "description": "Claude plugins from Abraxa Group."
+  },
+  "plugins": [
+    {
+      "name": "abraxa-laytime",
+      "source": "./plugins/abraxa-laytime",
+      "description": "Laytime, demurrage and despatch from a charter party and statements of facts: Claude reads the documents and fills in the laytime sheet, you decide the open points, and Laytime.com calculates it. Needs the Laytime.com connector.",
+      "version": "0.3.0",
+      "keywords": [
+        "laytime",
+        "demurrage",
+        "despatch",
+        "charter party",
+        "statement of facts",
+        "shipping"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "laytime": {
+      "type": "http",
+      "url": "https://my.laytime.com/digital-hub/mcp",
+      "oauth": {
+        "clientId": "cvO2RGASAEf20abBlymXs8i2RVjm4806",
+        "callbackPort": 33418
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "abraxa-laytime",
+  "version": "0.3.0",
+  "description": "Laytime, demurrage and despatch from a charter party and statements of facts: Claude reads the documents and fills in the laytime sheet, you decide the open points, and Laytime.com calculates it.",
+  "author": {
+    "name": "Abraxa"
+  }
+}
