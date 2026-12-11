@@ -6,6 +6,8 @@ A Claude plugin marketplace.
 |---|---|
 | [abraxa-laytime](plugins/abraxa-laytime) | Laytime, demurrage and despatch from a charter party and statements of facts, calculated by Laytime.com |
 
+Documentation: [Laytime.com for Claude](docs/laytime-for-claude.md)
+
 ## Install
 
 **Claude Code**
