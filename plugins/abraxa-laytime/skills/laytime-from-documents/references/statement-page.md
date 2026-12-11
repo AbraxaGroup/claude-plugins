@@ -1,12 +1,16 @@
+# Laytime statement page
+
+The full statement page, published as an artifact or written to a file. It renders itself from the JSON in its `<script type="application/json" id="data">` block, which holds the sample voyage from `sample-data.json`.
+
+To use it, copy the HTML inside the fence below and replace only the contents of that data block, as SKILL.md describes. Change nothing else.
+
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Laytime statement</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap">
 <style>
 :root{
   --background:oklch(0.9849 0.0029 264.5421);--foreground:oklch(0.2336 0.0348 278.4763);
@@ -305,3 +309,4 @@ render();
 
 </body>
 </html>
+```

@@ -1,4 +1,10 @@
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap">
+# Laytime statement card
+
+The short card shown inline with the Visualizer. It renders itself from the JSON in its `<script type="application/json" id="data">` block, which holds the sample voyage from `sample-data.json`.
+
+To use it, copy the HTML inside the fence below and replace only the contents of that data block, as SKILL.md describes. Change nothing else.
+
+```html
 <style>
 .lc{--card:oklch(1 0 0);--ink:oklch(0.2336 0.0348 278.4763);--ink2:oklch(0.5206 0.0462 277.0439);--line:oklch(0.92 0.0124 276.088);--muted:oklch(0.958 0.007 268.5471);--primary:oklch(0.511 0.086 186.4);--onp:oklch(0.986 0.007 247.9);--ok:oklch(0.5109 0.0861 186.39);--warn:oklch(0.72 0.14 75);--bad:oklch(0.5143 0.1978 16.935);font:14px/1.5 'Geist Variable','Geist',var(--font-sans),system-ui,sans-serif;color:var(--ink);background:var(--card);border:0.5px solid var(--line);border-radius:14px;padding:16px 18px;margin:4px 8px 14px;box-shadow:0 2px 10px 0 hsl(0 0% 0% / .10),0 1px 2px -1px hsl(0 0% 0% / .10)}
 @media (prefers-color-scheme:dark){.lc{--card:oklch(0.2416 0.0153 256.8075);--ink:oklch(0.852 0.0146 238.0433);--ink2:oklch(0.65 0.0102 242.9171);--line:oklch(0.3005 0.0169 244.7973);--muted:oklch(0.2621 0.0174 255.6766);--primary:oklch(0.437 0.071 188.2);--onp:oklch(0.93 0.029 248.1);--ok:oklch(0.6002 0.1038 184.7);--warn:oklch(0.78 0.13 78);--bad:oklch(0.6543 0.1972 23.4192);box-shadow:0 1px 3px 0 hsl(0 0% 0% / .25),0 4px 12px -2px hsl(0 0% 0% / .35)}}
@@ -58,3 +64,4 @@ document.getElementById('lc').innerHTML=`<div class="top">${WM}<span>› Laytime
 ${(D.openPoints||[]).length?`<button class="op" aria-expanded="false"><span>${D.openPoints.length} open point${D.openPoints.length>1?'s':''} decided</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><ul class="ops" hidden>${D.openPoints.map(n=>`<li>${esc(n.question)} <b>${esc(n.answer||'')}</b></li>`).join('')}</ul>`:''}
 <div class="act">${/^https:\/\//.test(D.appUrl||'')?`<a class="lnk" href="${esc(D.appUrl)}" target="_blank" rel="noopener">Open Laytime.com ↗</a>`:''}<span class="sp"></span><button class="b pri" data-ask="Open the full laytime statement page">View details ↗</button></div>`;
 </script>
+```

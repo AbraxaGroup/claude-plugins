@@ -22,12 +22,12 @@ Example prompts:
 ## Requirements
 
 - A Laytime.com account. You sign in with it the first time you use the connector, and each person signs in with their own account.
-- In Claude Code, the plugin brings the connector with it: after installing, run `/mcp`, pick `plugin:abraxa-laytime:laytime` and sign in.
+- In Claude Code, the plugin brings the connector with it. Install it with `/plugin install abraxa-laytime --marketplace AbraxaGroup/claude-plugins`, then run `/mcp`, pick `plugin:abraxa-laytime:laytime` and sign in.
 
 ## Data and privacy
 
 - Claude reads your documents itself. The documents are not sent to Laytime.com: only the laytime sheet Claude fills in from them (vessel, ports, cargo quantities, laytime terms and the timed events) is sent to the connector above.
-- The plugin sends data to no other service. The result card and statement page load the Geist font from Google Fonts.
+- The plugin sends data to no other service. The result card and statement page load nothing from other sites.
 - Nothing is stored: each calculation is run and returned, and is not saved to your Laytime.com account.
 - Laytime.com [privacy policy](https://laytime.com/privacy.html) and [terms](https://laytime.com/terms.html)
 

@@ -34,18 +34,18 @@ To show what another reading of a point would give, calculate it as a sheet of i
 
 ## 5. Show the result
 
-One data file drives two views: a short **card** (always) and the full **statement page** (when the user asks for it).
+One set of data drives two views: a short **card** (always) and the full **statement page** (when the user asks for it). The files named below are in this skill's folder: `${CLAUDE_PLUGIN_ROOT}/skills/laytime-from-documents/` when that variable is set, otherwise the folder this SKILL.md was loaded from.
 
-1. Write `data.json`. Copy `references/sample-data.json` as the shape and replace every value; keep the keys. Every time, duration and amount is copied from the answer as it is, never worked out:
+1. Build the data. Take `references/sample-data.json` as the shape and replace every value; keep the keys. Every time, duration and amount is copied from the answer as it is, never worked out:
    - `vessel`, `currency`; `result`: `type` "Demurrage" or "Despatch" and `amount`, or `{}` when the answer says no demurrage and no despatch; `allowed`, `used` from the answer's RESULT; `note`: its line on reversible or non-reversible.
    - `ports[]`, one per port in the answer: `name`, `type`; `timeline`: its NOR accepted, laytime commenced, demurrage from (`kind: "dem"`) and laytime completed lines; `calc`: allowed, used, time on demurrage and the money (mark the money `strong: true`, `tone` `bad` for demurrage or `ok` for despatch); `periods`: each period not counted in full, with `from`, `to`, `how` as the answer words it, and `reason` as you entered it in the sheet.
    - `openPoints`: each point with the reading the user chose. `sources`: the file names read.
    - `appUrl`: always `https://my.laytime.com`. The card and the page show it as an **Open Laytime.com** link; it uses the same Laytime sign-in as the connector.
-2. The skill's folder is `${CLAUDE_PLUGIN_ROOT}/skills/laytime-from-documents/` when that variable is set; otherwise the folder this SKILL.md was loaded from.
-3. Fill the card: `python3 <folder>/scripts/fill_page.py <folder>/assets/statement-card.html data.json card.html`, then Read `card.html`.
-4. Write "Here's the laytime statement." and show the card inline with the Visualizer: call `read_me` once (modules `interactive`, silently), then `show_widget` with the contents of `card.html` as `widget_code`, unchanged, and title `laytime_statement_card`.
+2. Fill a template. Each template is the HTML inside the fence of its Markdown file. Copy it whole and replace only the sample JSON inside `<script type="application/json" id="data">` with your data, as one line of JSON. In that JSON write every `<` as `<`, `>` as `>` and `&` as `&`, so no value can end the script. Change nothing else.
+3. Fill the card from `references/statement-card.md`. To keep the card small, its data leaves out `note`, `sources` and `footer`, and each port's `timeline` and `periods`; each port's `calc` keeps only the laytime allowed, laytime used and demurrage or despatch rows.
+4. Write "Here's the laytime statement." and show the card inline with the Visualizer: call `read_me` once (modules `interactive`, silently), then `show_widget` with the filled card as `widget_code` and title `laytime_statement_card`.
 5. Below the card, one or two short sentences: that the result rests on the sheet as filled in, and that **View details** opens the full statement. Don't repeat what the card shows.
 
-**Full page** (the card's **View details**, or when asked, or in a channel): fill `<folder>/assets/statement-page.html` with the same `data.json` (same script, output `statement-page.html`) and publish it as an artifact titled "Laytime statement — <vessel>". Reply in one line. Where artifacts are not available, as in Claude Code, write the file and give its path.
+**Full page** (the card's **View details**, or when asked, or in a channel): fill `references/statement-page.md` with the full data and publish it as an artifact titled "Laytime statement — <vessel>". Reply in one line. Where artifacts are not available, as in Claude Code, write it to `statement-page.html` and give its path.
 
 No Visualizer in this session (for example Slack or Claude Code): skip the card, reply in at most 8 lines from the answer (the money, allowed and used, the periods not counted in full per port, and that it rests on the sheet as filled in), and offer the full page.
