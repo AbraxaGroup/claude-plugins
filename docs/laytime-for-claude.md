@@ -52,7 +52,7 @@ Example prompts:
 
 Your documents stay in Claude. Only the laytime sheet Claude fills in from them is sent to Laytime.com: vessel, ports, cargo quantities, laytime terms and the timed events.
 
-- **Nothing is stored.** Each calculation is run and returned. It is not saved to your Laytime.com account.
+- **Nothing is saved to your account.** Each calculation is run, returned and deleted straight away. Laytime.com's database backups keep a copy for up to 14 days.
 - **No other services.** The plugin sends data only to Laytime.com. The result card and statement page load nothing from other sites.
 - **Your own access.** Each person signs in with their own Laytime.com account, and Claude acts only with that person's access.
 

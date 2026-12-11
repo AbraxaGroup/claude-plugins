@@ -28,7 +28,7 @@ Example prompts:
 
 - Claude reads your documents itself. The documents are not sent to Laytime.com: only the laytime sheet Claude fills in from them (vessel, ports, cargo quantities, laytime terms and the timed events) is sent to the connector above.
 - The plugin sends data to no other service. The result card and statement page load nothing from other sites.
-- Nothing is stored: each calculation is run and returned, and is not saved to your Laytime.com account.
+- Nothing is saved to your Laytime.com account: each calculation is run, returned and deleted straight away. Laytime.com's database backups keep a copy for up to 14 days.
 - Laytime.com [privacy policy](https://laytime.com/privacy.html) and [terms](https://laytime.com/terms.html)
 
 ## Limitations

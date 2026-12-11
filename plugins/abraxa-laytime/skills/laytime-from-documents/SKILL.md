@@ -28,7 +28,7 @@ Before the first calculation, write the numbered list of open points and stop, a
 
 ## 4. Calculate
 
-Call `calculate_laytime_sheet` once with the whole voyage, all ports together. Nothing is stored. If the sheet is refused, the answer says why in the sheet's words: fix that field, or ask the user if it needs a decision.
+Call `calculate_laytime_sheet` once with the whole voyage, all ports together. Nothing is saved to the user's account. If the sheet is refused, the answer says why in the sheet's words: fix that field, or ask the user if it needs a decision.
 
 To show what another reading of a point would give, calculate it as a sheet of its own and say which point differs.
 
