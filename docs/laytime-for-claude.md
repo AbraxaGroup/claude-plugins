@@ -72,3 +72,5 @@ See the Laytime.com [privacy policy](https://laytime.com/privacy.html) and [term
 ## Support
 
 For help with your account, the connector or a calculation, write to <contact@laytime.com>.
+
+To report a security vulnerability, write to the same address with "Security" in the subject line.

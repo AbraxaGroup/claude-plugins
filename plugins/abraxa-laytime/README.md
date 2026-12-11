@@ -41,6 +41,7 @@ Example prompts:
 
 - Documentation: [Laytime.com for Claude](https://github.com/AbraxaGroup/claude-plugins/blob/main/docs/laytime-for-claude.md)
 - Contact: [contact@laytime.com](mailto:contact@laytime.com)
+- Security: to report a vulnerability, write to [contact@laytime.com](mailto:contact@laytime.com) with "Security" in the subject line.
 
 ## License
 
